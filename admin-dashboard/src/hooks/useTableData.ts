@@ -12,13 +12,13 @@ export function useTableData(tableName: string | null) {
       return
     }
 
-    async function fetchData() {
+    async function fetchData(table: string) {
       setLoading(true)
       setError(null)
 
       try {
         const { data: tableData, error: fetchError } = await supabase
-          .from(tableName)
+          .from(table)
           .select('*')
           .limit(100)
 
@@ -32,7 +32,7 @@ export function useTableData(tableName: string | null) {
       }
     }
 
-    fetchData()
+    fetchData(tableName)
   }, [tableName])
 
   return { data, loading, error }
