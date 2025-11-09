@@ -1,0 +1,52 @@
+{
+  "daily_records": [
+    {
+      "date": "2025-11-07",
+      "total_tasks": 5,
+      "completed_tasks": 3,
+      "completion_rate": 0.6,
+      "effort_standards": {
+        "goal_001": {
+          "target": 2,
+          "actual": 1,
+          "achieved": false
+        },
+        "goal_002": {
+          "target": 1,
+          "actual": 1.5,
+          "achieved": true
+        },
+        "goal_003": {
+          "target": 4,
+          "actual": 1,
+          "achieved": false,
+          "note": "weekly target, current week progress"
+        }
+      }
+    },
+    {
+      "date": "2025-11-06",
+      "total_tasks": 5,
+      "completed_tasks": 4,
+      "completion_rate": 0.8,
+      "effort_standards": {
+        "goal_001": {
+          "target": 2,
+          "actual": 2,
+          "achieved": true
+        },
+        "goal_002": {
+          "target": 1,
+          "actual": 2,
+          "achieved": true
+        },
+        "goal_003": {
+          "target": 4,
+          "actual": 1,
+          "achieved": false,
+          "note": "weekly target, current week progress"
+        }
+      }
+    }
+  ]
+}

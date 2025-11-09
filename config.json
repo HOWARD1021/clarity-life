@@ -1,0 +1,9 @@
+{
+  "user_name": "Howard",
+  "notification_time": "22:00",
+  "timezone": "Asia/Taipei",
+  "daily_task_limit": 5,
+  "corner_delete_days": 14,
+  "created_at": "2025-11-08",
+  "version": "1.0.0-demo"
+}

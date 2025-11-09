@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": "task_corner_001",
+      "project_id": "proj_001",
+      "title": "剪輯 ChatGPT 教學影片",
+      "tags": ["剪片", "AI"],
+      "original_date": "2025-11-05",
+      "moved_to_corner_at": "2025-11-06T00:00:00",
+      "days_delayed": 3,
+      "moved_count": 3
+    },
+    {
+      "id": "task_corner_002",
+      "project_id": "proj_002",
+      "title": "測試 LoRA 訓練流程",
+      "tags": ["AI開發", "實驗"],
+      "original_date": "2025-11-01",
+      "moved_to_corner_at": "2025-11-02T00:00:00",
+      "days_delayed": 7,
+      "moved_count": 7
+    },
+    {
+      "id": "task_corner_003",
+      "project_id": "proj_003",
+      "title": "學習 SEO 關鍵字分析",
+      "tags": ["SEO", "學習"],
+      "original_date": "2025-10-25",
+      "moved_to_corner_at": "2025-10-26T00:00:00",
+      "days_delayed": 14,
+      "moved_count": 14
+    }
+  ]
+}

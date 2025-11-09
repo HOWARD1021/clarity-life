@@ -1,0 +1,43 @@
+{
+  "goals": [
+    {
+      "id": "goal_001",
+      "title": "成為優秀的剪片師",
+      "description": "製作高品質的教學影片，幫助他人學習 AI 工具",
+      "effort_standard": {
+        "description": "每天至少剪 2 部片",
+        "type": "daily",
+        "target": 2,
+        "unit": "部片"
+      },
+      "created_at": "2025-11-08",
+      "active": true
+    },
+    {
+      "id": "goal_002",
+      "title": "成為 AI Agent 專家",
+      "description": "深入研究 AI 模型與應用，掌握生圖、Agent 等技術",
+      "effort_standard": {
+        "description": "每天至少學習 1 小時",
+        "type": "daily",
+        "target": 1,
+        "unit": "小時"
+      },
+      "created_at": "2025-11-08",
+      "active": true
+    },
+    {
+      "id": "goal_003",
+      "title": "保持健康體態",
+      "description": "規律運動、健康飲食、記錄身體狀況",
+      "effort_standard": {
+        "description": "每週至少運動 4 次",
+        "type": "weekly",
+        "target": 4,
+        "unit": "次"
+      },
+      "created_at": "2025-11-08",
+      "active": true
+    }
+  ]
+}

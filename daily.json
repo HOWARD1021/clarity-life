@@ -1,0 +1,64 @@
+{
+  "date": "2025-11-08",
+  "tasks": [
+    {
+      "id": "task_001",
+      "project_id": "proj_001",
+      "title": "剪輯 Midjourney 教學影片",
+      "tags": [
+        "剪片",
+        "AI"
+      ],
+      "completed": true,
+      "created_at": "2025-11-08T09:00:00",
+      "completed_at": "2025-11-08T22:17:15.799027"
+    },
+    {
+      "id": "task_002",
+      "project_id": "proj_002",
+      "title": "整理 Stable Diffusion 語法筆記",
+      "tags": [
+        "AI開發",
+        "筆記"
+      ],
+      "completed": false,
+      "created_at": "2025-11-08T09:00:00",
+      "completed_at": null
+    },
+    {
+      "id": "task_003",
+      "project_id": "proj_004",
+      "title": "做 30 分鐘重訓 + 記錄進步幅度",
+      "tags": [
+        "運動",
+        "健康"
+      ],
+      "completed": false,
+      "created_at": "2025-11-08T09:00:00",
+      "completed_at": null
+    },
+    {
+      "id": "task_004",
+      "project_id": "proj_004",
+      "title": "學習一個新的運動技巧",
+      "tags": [
+        "運動",
+        "學習"
+      ],
+      "completed": false,
+      "created_at": "2025-11-08T09:00:00",
+      "completed_at": null
+    },
+    {
+      "id": "task_005",
+      "project_id": "proj_004",
+      "title": "記錄今天吃了什麼",
+      "tags": [
+        "健康"
+      ],
+      "completed": false,
+      "created_at": "2025-11-08T09:00:00",
+      "completed_at": null
+    }
+  ]
+}
