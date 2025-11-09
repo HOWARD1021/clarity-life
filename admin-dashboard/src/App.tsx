@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { TableList } from '@/components/TableList'
+import { TableViewer } from '@/components/TableViewer'
 
 function App() {
   const [selectedTable, setSelectedTable] = useState<string | null>(null)
@@ -16,11 +17,7 @@ function App() {
             />
           </div>
           <div className="col-span-8">
-            {selectedTable ? (
-              <div className="text-lg">Selected: {selectedTable}</div>
-            ) : (
-              <div className="text-gray-500">Select a table to view data</div>
-            )}
+            <TableViewer tableName={selectedTable} />
           </div>
         </div>
       </div>
