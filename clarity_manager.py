@@ -7,7 +7,7 @@ Clarity Life Manager - Core Management Script (Supabase Version)
 """
 
 import os
-from datetime import datetime, date
+from datetime import datetime, date, timedelta
 from typing import List, Dict, Any, Optional
 from supabase import create_client, Client
 from dotenv import load_dotenv
@@ -498,16 +498,52 @@ class ClarityLifeManager:
 
         return f"✅ 筆記已新增"
 
+    def daily_reset(self) -> str:
+        """每日自動重置（由 GitHub Actions 在午夜觸發）"""
+        # 1. 先執行每日回顧，將未完成的任務移到角落
+        review_result = self.daily_review()
+
+        # 2. 清理超過 14 天的角落任務
+        cleanup_result = self.supabase.rpc('cleanup_old_corner_tasks').execute()
+
+        # 3. 記錄執行時間
+        now = datetime.now().isoformat()
+
+        output = [f"\n🌙 每日重置完成 ({now})\n"]
+        output.append(review_result)
+        output.append("\n🗑️  已清理超過 14 天的角落任務")
+
+        return "\n".join(output)
+
 
 def main():
     """測試用主程式"""
+    import sys
+
     manager = ClarityLifeManager()
 
+    # 支援命令列參數
+    if len(sys.argv) > 1:
+        command = sys.argv[1]
+
+        if command == "--daily-reset":
+            print(manager.daily_reset())
+            return
+        elif command == "--show-today":
+            print(manager.show_today())
+            return
+        elif command == "--daily-review":
+            print(manager.daily_review())
+            return
+        else:
+            print(f"未知指令：{command}")
+            print("可用指令：--daily-reset, --show-today, --daily-review")
+            return
+
+    # 預設顯示今天的任務
     print("=" * 60)
     print("清晰性人生管理器 (Supabase 版本)")
     print("=" * 60)
-
-    # 測試顯示今天的任務
     print(manager.show_today())
 
 

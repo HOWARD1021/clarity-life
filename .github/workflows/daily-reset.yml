@@ -1,0 +1,31 @@
+name: Daily Reset at Midnight
+
+on:
+  schedule:
+    # 每天 UTC 16:00 (台北時間 00:00)
+    - cron: '0 16 * * *'
+  workflow_dispatch:  # 允許手動觸發測試
+
+jobs:
+  daily-reset:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install python-dotenv supabase
+
+      - name: Run daily reset
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          python3 clarity_manager.py --daily-reset
