@@ -1,6 +1,7 @@
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { CLARITY_TABLES, TableInfo } from "@/types/database"
+import { CLARITY_TABLES } from "@/types/database"
+import { useTableCounts } from "@/hooks/useTableCounts"
 
 interface TableListProps {
   onTableSelect: (tableName: string) => void
@@ -8,6 +9,8 @@ interface TableListProps {
 }
 
 export function TableList({ onTableSelect, selectedTable }: TableListProps) {
+  const { counts, loading } = useTableCounts()
+
   return (
     <Card>
       <CardHeader>
@@ -27,9 +30,14 @@ export function TableList({ onTableSelect, selectedTable }: TableListProps) {
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <span className="text-xl">{table.icon}</span>
-                <span className="font-medium">{table.displayName}</span>
+                <div>
+                  <div className="font-medium">{table.displayName}</div>
+                  <div className="text-xs text-gray-500">{table.name}</div>
+                </div>
               </div>
-              <Badge variant="secondary">{table.name}</Badge>
+              <Badge variant="secondary">
+                {loading ? '...' : counts[table.name] || 0}
+              </Badge>
             </div>
           </button>
         ))}
